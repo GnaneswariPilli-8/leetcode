@@ -40,6 +40,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0013-roman-to-integer) |
+| [0509-fibonacci-number](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0509-fibonacci-number) |
 ## Sorting
 |  |
 | ------- |
@@ -53,4 +54,16 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/GnaneswariPilli-8/leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
