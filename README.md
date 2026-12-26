@@ -6,6 +6,7 @@
 | ------- |
 | [0027-remove-element](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0125-valid-palindrome) |
+| [0234-palindrome-linked-list](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## String
@@ -62,6 +63,7 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0234-palindrome-linked-list](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -71,4 +73,9 @@
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0021-merge-two-sorted-lists) |
+| [0234-palindrome-linked-list](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0234-palindrome-linked-list) |
+## Stack
+|  |
+| ------- |
+| [0234-palindrome-linked-list](https://github.com/GnaneswariPilli-8/leetcode/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
